@@ -15,7 +15,8 @@ __Get the dependencies__
 ```shell
 cd GEOSAQcGAN
 mepo clone
-``
+```
+
 __Build the tool__
 
 ```shell
@@ -51,6 +52,36 @@ will have the directory structure:
 ```
 
 ## Create the experiment directory
+
+Go to the `install/bin` folder where you will find:
+
+```
+forecast_run_discover.j  g5_modules.sh  tests
+forecast_run_prism.j     NASA_AQcGAN    validation_run_discover.j
+g5_modules               run_setup.py   validation_run_prism.j
+```
+
+To create the experiment directory, run the `run_setup.py` script:
+
+```shell
+./run_setup.py
+```
+
+You will be asked to provide:
+
+- An experiment name (in one word), say `my_new_exp`
+- Your group id (run the `getsponsor` command to get the list of available ids)
+
+The folder `my_new_exp` will be created at the same level of the `GEOSAQcGAN` folder. 
+It will contain at least (assuming that we are using `discover`):
+
+```
+config: folder containing YAML configuration files for forecasting and validation. 
+forecast_run_discover.j:   
+geos_cf_preproc_collections.yaml  
+validation_run_discover.j
+```
+
 
 ## Run the `SLURM` job script
 
