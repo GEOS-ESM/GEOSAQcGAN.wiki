@@ -78,13 +78,31 @@ It will contain at least (assuming that we are using `discover`):
 ```
 config: folder containing YAML configuration files 
         for forecasting and validation. 
-forecast_run_discover.j:   
-geos_cf_preproc_collections.yaml: YAML configuration  
-validation_run_discover.j
+forecast_run_discover.j: SLURM scrip for forecasting.  
+geos_cf_preproc_collections.yaml: YAML configuration file that
+         is used to set the start and end dates.  
+validation_run_discover.j: SLURM script for validation.
 ```
 
 
 ## Run the `SLURM` job script
+
+If needed, you can edit the `forecast_run_discover.j` and `validation_run_discover.j` 
+files to change the SLURM settings (top of the files).
+
+ 
+To run the forecast, issue the command:
+
+```shell
+sbatch forecast_run_discover.j
+```
+
+For the validation:
+
+```shell
+sbatch validation_run_discover.j
+``` 
+
 
 ## Check the results
 
