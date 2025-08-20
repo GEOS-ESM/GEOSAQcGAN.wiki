@@ -76,9 +76,10 @@ The folder `my_new_exp` will be created at the same level of the `GEOSAQcGAN` fo
 It will contain at least (assuming that we are using `discover`):
 
 ```
-config: folder containing YAML configuration files for forecasting and validation. 
+config: folder containing YAML configuration files 
+        for forecasting and validation. 
 forecast_run_discover.j:   
-geos_cf_preproc_collections.yaml  
+geos_cf_preproc_collections.yaml: YAML configuration  
 validation_run_discover.j
 ```
 
