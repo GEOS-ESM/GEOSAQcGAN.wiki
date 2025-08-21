@@ -1,6 +1,6 @@
 We describe here the steps users need to follow to run the `AQcGAN` tool.
 
-## Install the tool
+## 🚦 Install the tool
 
 Here, we repeat the instructions provided in the `README.md` file.
 
@@ -35,6 +35,11 @@ make -j6 install
 If everything goes well, all the necessary files will be in the `../install` folder that
 will have the directory structure:
 
+<details>
+
+<summary><b>Directory structure</b></summary>
+
+```text
 ```
 |____bin
 | |____tests
@@ -57,8 +62,10 @@ will have the directory structure:
 | | | |____models
 
 ```
+</details>
 
-## Create the experiment directory
+
+## 🚦 Create the experiment directory
 
 Go to the `install/bin` folder where you will find:
 
@@ -92,7 +99,7 @@ validation_run_discover.j: SLURM script for validation.
 ```
 
 
-## Run the `SLURM` job script
+## 🚦 Run the `SLURM` job script
 
 If needed, you can edit the `forecast_run_discover.j` and `validation_run_discover.j` 
 files to change the SLURM settings (top of the files).
@@ -111,6 +118,6 @@ sbatch validation_run_discover.j
 ``` 
 
 
-## Check the results
+## 🚦 Check the results
 
 
