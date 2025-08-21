@@ -40,7 +40,6 @@ will have the directory structure:
 <summary><b>Directory structure</b></summary>
 
 ```text
-```
 |____bin
 | |____tests
 | | |____validate
