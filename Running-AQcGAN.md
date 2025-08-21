@@ -4,6 +4,13 @@ We describe here the steps users need to follow to run the `AQcGAN` tool.
 
 Here, we repeat the instructions provided in the `README.md` file.
 
+__Load GEOS internal modules__
+
+```shell
+module use -a /discover/swdev/gmao_SIteam/modulefiles-SLES15
+module load GEOSenv
+```
+
 __Obtain the code__
 
 ```shell
